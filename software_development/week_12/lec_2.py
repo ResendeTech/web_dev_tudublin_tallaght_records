@@ -50,7 +50,7 @@ def ex_2():
     average_items_per_sale = total_items_sold / total_sales_qty
     
     print(f"Total sales: {total_sales_euro} euros")
-    print(f"Average spend per sale: {average_sale_euro}")
+    print(f"Average spend per sale: {average_sale_euro} euros")
     print(f"Average items sold per sale: {average_items_per_sale}")
 
 exercises = {
